@@ -2,11 +2,11 @@
 
 ## Acquire the code
 
-You can acquire the code from 3 wais:
+You can acquire the code from 3 ways:
 
-1. Using composer
-2. Cloning the repository
-3. Downloading .zip/.tar.gz file.
+1. Using composer;
+2. Cloning the repository;
+3. Downloading .zip/.tar.gz file;
 
 ### Using composer
 
