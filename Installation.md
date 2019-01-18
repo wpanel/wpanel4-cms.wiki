@@ -46,6 +46,4 @@ If you want to use MySQL on your project, follow these steps:
 6. Create the ROOT user
 7. Done!
 
-You'll see the Setup page that is just a form to create the first user to Admin. Insert your email and a password to be redirected to the Admin login page.
-
 After to perform your first login, check the link "View Website" on the top right to access the site. Or just open a new Tab on your browser and access again the localhost page.
